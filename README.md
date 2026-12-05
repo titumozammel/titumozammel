@@ -70,7 +70,7 @@ Each of the five companion repositories (HEEn, OSF, EES, 3C, and 5R) opens with 
 
 **In a KPI review**
 
-**KPIs look fine. Do EX and CX agree?** A KPI review may show sales, production and supply chain targets as met. Are EX, CX, and capability and capacity in the room? EX and CX are evidence to examine alongside capacity; neither alone establishes the cause or shows Sustainable Growth. Common phrasings are chosen to show contrast, not to describe how established methods begin.
+**KPIs look fine. Do EX and CX agree?** A KPI review may show sales, production and supply chain targets as met. Are EX, CX, and capability and capacity part of the review discussion? EX and CX are evidence to examine alongside capacity; neither alone establishes the cause or shows Sustainable Growth. Common phrasings are chosen to show contrast, not to describe how established methods begin.
 
 | KPI review focus | One common starting question | HEE adds a question that starts with your context |
 | --- | --- | --- |
