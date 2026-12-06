@@ -12,7 +12,7 @@ Human Energy Economics (HEE) is a practice-driven management approach that bring
 
 **The central concern:** Not only what the organization achieves, but whether it can continue achieving valuable results without unnecessarily degrading the capacity required to do it again.
 
-**One idea to take away.** Your situation points to a question to investigate, not a conclusion.
+**One idea to take away.** Your situation can point to a question to investigate.
 
 > **Status.** HEE comes from the author’s practice. Author-reported results have not been independently verified; the [evidence note](#what-hee-is-and-is-not) says what is and is not established. You are welcome to examine whether it fits your context, and to tell the author what you find.
 
