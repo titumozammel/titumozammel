@@ -41,7 +41,9 @@ Each situation is paired with a question and a framework for possible further ex
 
 *This table is a summary. No table can list every situation, so these six are common starting points for inquiry, not diagnoses. Your situation may fit more than one row, or none exactly; if none fits, state what you want to achieve, prevent, understand, or verify, describe the relevant context, and start with the [Practitioner Field Guide](https://github.com/titumozammel/human-energy-economics#practitioner-field-guide).*
 
-**Feeling worn down at work?** Start by examining work demands and conditions. See [Three rules that do not bend](https://github.com/titumozammel/human-energy-economics#three-rules-that-do-not-bend-h).
+Money was spent, but the expected result is not yet clear? You are welcome to explore [Cost to outcome and cost to impact →](#cost-to-outcome-and-cost-to-impact)
+
+**Feeling worn down at work?** Work demands and conditions may be a useful place to begin. See [Three rules that do not bend](https://github.com/titumozammel/human-energy-economics#three-rules-that-do-not-bend-h).
 
 Each of the five companion repositories (HEEn, OSF, EES, 3C, and 5R) opens with a short **“A situation to consider”** section: where it may fit, questions to consider, and a worked example explained step by step. Two Checks is a section of the Core README. The examples are marked **[Illustrative]**: they are invented to show the thinking, not reported results. Prefer to start from a question instead of a situation? See **Find Your Question**.
 
@@ -53,7 +55,7 @@ Each of the five companion repositories (HEEn, OSF, EES, 3C, and 5R) opens with 
 
 ## Find Your Question
 
-**Find Your Situation** tells you where to begin when you recognize your week. **Find Your Question** is the other way in: use it when you already know what you need to understand or decide. Either way, each answer points to the section of the Core README or companion repository that addresses it.
+**Find Your Situation** offers a place to begin when a row sounds like your week. **Find Your Question** is the other way in, for when you already know what you need to understand or decide. Either way, each answer points to the section of the Core README or companion repository that addresses it.
 
 | Question | Primary function | Asked by | Answered in | Decision it may inform |
 | --- | --- | --- | --- | --- |
@@ -77,7 +79,7 @@ Each of the five companion repositories (HEEn, OSF, EES, 3C, and 5R) opens with 
 | Improvement | How can we improve? What should we improve? *(for example, continuous improvement and development)* | What limits performance? |
 | Gap | What is the gap? | What keeps the gap open? |
 | Strengths and weaknesses | What are our strengths and weaknesses? *(SWOT)* | What capability do we have, and what capacity is left to apply it? |
-| Missed target | Who missed the target? | Was the capacity spent justified? Is the next cycle covered? |
+| Missed target | What may have contributed to the missed target? | Was the capacity spent justified? Is the next cycle covered? |
 | Incentive | Who earns the incentive? | What do EX and CX show alongside the KPI? |
 | Resources | Do we need more people, time or budget? | Where is the capacity we already have going? |
 | Fixing | What do we fix next? | What keeps creating the fix? |
@@ -125,11 +127,15 @@ This Profile is the top-level navigation document for HEE; the Core README is au
 
 | Audience | What you can take away | Start here | First useful step | Suggested time |
 | --- | --- | --- | --- | --- |
-| **Board and audit committee** | Two Checks: a way to separate justified spending from a future-capacity shortfall | [Board report (Core)](https://github.com/titumozammel/human-energy-economics#board-report-one-page-multi-capital-h), [Two Checks: Shortfall or Justified Spending?](#two-checks-shortfall-or-justified-spending). Then skim: [Better, Faster Decisions](#better-faster-decisions) | Ask separately: was the capacity spent justified, and does credible expected usable capacity cover legitimate next-cycle demand? | 10 min |
-| **CEO, C-suite, and owners** | A way to see what results have consumed and what capacity remains | [HEE at a Glance](#hee-at-a-glance), [Owner brief (Core)](https://github.com/titumozammel/human-energy-economics#the-owner-brief-decision-guide-h). Then skim: [Better, Faster Decisions](#better-faster-decisions) | Review whether last-cycle expenditure was justified; assess whether next-cycle legitimate demand is covered | 15 min |
-| **Operations managers and team leaders** | The sentence that sounds like your week, mapped to the right tool | [Find Your Situation](#find-your-situation). Then skim: [Three Investigation Routes: Diagnose, Establish, Verify](#three-investigation-routes-diagnose-establish-verify) | Open the one framework your situation points to and read its “A situation to consider” section | 15 min |
-| **Practitioners and consultants** | Three investigation routes and the Field Guide | [Three Investigation Routes: Diagnose, Establish, Verify](#three-investigation-routes-diagnose-establish-verify), [Field Guide (Core)](https://github.com/titumozammel/human-energy-economics#practitioner-field-guide). Then skim: [What Determines the Capacity Behind Results?](#what-determines-the-capacity-behind-results) | Start with Field Triage on one live problem | 30 min |
-| **New to HEE** | What HEE is in plain words, and how to use it | [HEE at a Glance](#hee-at-a-glance). Then skim: [Find Your Question](#find-your-question) | Read the four questions, then pick one row from Find Your Situation | 10 min |
+| **Board and audit committee** | Two Checks: a way to separate justified spending from a future-capacity shortfall | [Board report (Core)](https://github.com/titumozammel/human-energy-economics#board-report-one-page-multi-capital-h), [Two Checks: Shortfall or Justified Spending?](#two-checks-shortfall-or-justified-spending). Then skim: [Better, Faster Decisions](#better-faster-decisions) | Two separate questions: was the capacity spent justified, and does credible expected usable capacity cover legitimate next-cycle demand? | 10 min |
+| **CEO, C-suite, and owners** | A way to see what results have consumed and what capacity remains | [HEE at a Glance](#hee-at-a-glance), [Owner brief (Core)](https://github.com/titumozammel/human-energy-economics#the-owner-brief-decision-guide-h). Then skim: [Better, Faster Decisions](#better-faster-decisions) | Whether last-cycle expenditure was justified, and whether next-cycle legitimate demand is covered | 15 min |
+| **Operations managers and team leaders** | The sentence that sounds like your week, mapped to the right tool | [Find Your Situation](#find-your-situation). Then skim: [Three Investigation Routes: Diagnose, Establish, Verify](#three-investigation-routes-diagnose-establish-verify) | The framework your situation points to, and its “A situation to consider” section | 15 min |
+| **Practitioners and consultants** | Three investigation routes and the Field Guide | [Three Investigation Routes: Diagnose, Establish, Verify](#three-investigation-routes-diagnose-establish-verify), [Field Guide (Core)](https://github.com/titumozammel/human-energy-economics#practitioner-field-guide). Then skim: [What Determines the Capacity Behind Results?](#what-determines-the-capacity-behind-results) | Field Triage on one live problem is a possible first step | 30 min |
+| **Finance, PMO and project sponsors** | A way to ask what evidence shows the outcome, what lasted afterward, and what capacity it took | [Cost to outcome and cost to impact](#cost-to-outcome-and-cost-to-impact), [Two Checks: Shortfall or Justified Spending?](#two-checks-shortfall-or-justified-spending) | One spending item: what result was expected, what evidence is available, and is the next cycle covered? | 10 min |
+| **HR, learning and people managers** | A way to tell whether capability is missing, blocked or stretched thin, before training is proposed | [Find Your Situation](#find-your-situation), [Find by role (Core)](https://github.com/titumozammel/human-energy-economics#find-by-role-h) | One stalled item: is the skill missing, or is its use blocked? | 10 min |
+| **Individual employees and specialists** | Questions about work conditions, not a verdict on anyone | [Find Your Question](#find-your-question) | Which work demands or conditions may be drawing on the time, attention and energy available? | 10 min |
+| **Teachers and students** | HEE’s questions applied to study and learning | [Two Checks for school and individual learning (Core)](https://github.com/titumozammel/human-energy-economics#two-checks-for-school-and-individual-learning-illustrative) | One study or learning commitment: was the effort justified, and is next week’s capacity covered? | 10 min |
+| **New to HEE** | What HEE is in plain words, and how to use it | [HEE at a Glance](#hee-at-a-glance). Then skim: [Find Your Question](#find-your-question) | The four questions, then one row from Find Your Situation that sounds like your week | 10 min |
 
 *Times are suggestions, not measurements. The first useful step is a suggestion; the decision stays yours.*
 
@@ -137,15 +143,15 @@ This Profile is the top-level navigation document for HEE; the Core README is au
 
 **For a brief visit,** [Find Your Situation](#find-your-situation) offers a possible starting point: a row that sounds like your week, with the tool beside it.
 
-**You can defer on a first reading:** the Core README’s Research notes. Read the evidence note before applying the guidance. To check or test a claim, see the [Research notes](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md).
+**You can defer on a first reading:** the Core README’s Research notes. You are welcome to read the evidence note before applying the guidance. To check or test a claim, see the [Research notes](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md).
 
 ## Start with your context: when, what, and where?
 
 **(Time, Object, and Location) [H]** HEE helps you look at each situation through three things: Time, Object, and Location. Then you decide which conditions to keep, change, or stop. This frame organizes your questions; it does not replace them. You still need to examine objectives, evidence, dependencies, constraints, and consequences.
 
-*Time* is when: the timing, how often, how long, the cycle, and the window for the decision. *Object* identifies the concerns that materially matter to this inquiry: those that could reasonably change the decision, the usable capacity, or a consequential result for those affected. Many concerns may be present (a process, a drain, people, a role, an objective, a vision, a mission, a goal). Write down which ones you set aside, and why. *Location* is where: the physical setting, the culture, the conditions, and related factors.
+*Time* is when: the timing, how often, how long, the cycle, and the window for the decision. *Object* identifies the concerns that materially matter to this inquiry: those that could reasonably change the decision, the usable capacity, or a consequential result for those affected. Many concerns may be present (a process, a drain, people, a role, an objective, a vision, a mission, a goal). It can help to note which ones you set aside, and why. *Location* is where: the physical setting, the culture, the conditions, and related factors.
 
-In the author’s practice, context guides the focus and shapes the questions. Evidence can support a diagnosis, reduce uncertainty before a decision, or check practice against a standard; see [Three Investigation Routes](#three-investigation-routes-diagnose-establish-verify). What the evidence shows informs the action. The [Decision Point](#the-decision-point) supports review before commitment and after outcomes emerge. Write one line each for Time, Object, and Location, and compare them with those of any case you read before applying its lessons. HEE applies where the Object affects capacity, demand, application, or execution. This frame is a guide, not a required sequence, and others have not yet tested it. The [3C Strategic Approach](https://github.com/titumozammel/3c-strategic-approach) is used inside this frame: its three contexts (Source, Dependency, Constraint) are lenses for looking at a condition, and they are distinct from the frame.
+In the author’s practice, context guides the focus and shapes the questions. Evidence can support a diagnosis, reduce uncertainty before a decision, or check practice against a standard; see [Three Investigation Routes](#three-investigation-routes-diagnose-establish-verify). What the evidence shows informs the action. The [Decision Point](#the-decision-point) supports review before commitment and after outcomes emerge. A brief line each for Time, Object, and Location can help, and so can comparing them with those of any case you read before applying its lessons. HEE applies where the Object affects capacity, demand, application, or execution. This frame is a guide, not a required sequence, and others have not yet tested it. The [3C Strategic Approach](https://github.com/titumozammel/3c-strategic-approach) is used inside this frame: its three contexts (Source, Dependency, Constraint) are lenses for looking at a condition, and they are distinct from the frame.
 
 ![Roadmap. The objective: what result matters? Then what needs attention: a shortfall, a risk, or a new commitment. Context: when, what and where. The context informs four inquiry areas considered in parallel: Capability, can we do it; Capacity, is there enough usable capacity; Enablement, can capability be applied; Connection, can capabilities work together. All four feed Evidence: what does the evidence show. Possible responses: change, retain, investigate or pause. Review: was the result achieved and is the next cycle covered. Learning and reassessment return to the context.](hee-roadmap.png)
 
@@ -165,7 +171,7 @@ Human Energy Economics (HEE) is a capacity lens (a way of looking at capacity) i
 
 *Practice-driven* means it comes from practice, was tested in the author’s practice (author-reported), and is designed for practitioners. The [Core README](https://github.com/titumozammel/human-energy-economics#4-core-definitions) holds the full definition.
 
-HEE treats human energy (the cognitive, emotional, and physical capacity people bring to work) as a management resource that can be consumed, depleted, protected, and renewed. **Capability** is what people can do; **capacity** is how much of it can be applied; **enablement** is the work conditions that let it be applied.
+HEE treats human energy (the cognitive, emotional, and physical capacity people bring to work) as a management resource that can be consumed, depleted, protected, and renewed. **Capability** is what people can do; **capacity** is the time, attention and energy available for the work; **enablement** is the work conditions that let capability be applied.
 
 **An approach supported by checklists.** HEE is guided by principles and starts with context: it uses evidence to examine the questions the context calls for. Its checklists help avoid omissions and record reasoning; they do not determine the answer.
 
@@ -181,6 +187,15 @@ Three distinctions run through that inquiry. It asks what **limits or blocks** c
 
 HEE is intended to help owners decide with clearer support, give practitioners a route from problem to defensible intervention, give researchers material to test, and give reviewers an evidence trail they can re-perform.
 
+### Cost to outcome and cost to impact
+
+Outcomes and impacts can take time to become clear. Questions to consider include:
+
+- **Cost to outcome:** What results did the spending contribute to, and what evidence supports that connection?
+- **Cost to impact:** What wider or lasting changes did it contribute to, during the work or afterward?
+
+Alongside financial measures such as ROI, HEE offers two separate checks on capacity—the time, attention and energy available for the work: Was the capacity spent justified? Is the next cycle covered?
+
 ### Why HEE matters
 
 Results show what an organization achieved. They do not show whether the capacity behind them is being renewed or used up. HEE’s emphasis is on one added question, alongside the questions you already ask about work, waste, and delay:
@@ -189,7 +204,7 @@ Results show what an organization achieved. They do not show whether the capacit
 
 The Two Checks, the investigation routes and the companion frameworks are ways to answer it with evidence. Whether it helps in your setting is for you to judge.
 
-One author-reported observation (not independently verified): customer experience comes first, and sustained customer experience appeared to depend on work conditions that support employees. Treat it as a question to investigate in your setting, not a rule.
+One author-reported observation (not independently verified): customer experience comes first, and sustained customer experience appeared to depend on work conditions that support employees. It is offered as a question to investigate in your setting, not a rule.
 
 ### How HEE helps you work through an execution problem
 
@@ -203,7 +218,7 @@ One author-reported observation (not independently verified): customer experienc
 
 ### 3. How do I apply it to my problem?
 
-**Context shapes the route.** Use the Time, Object, and Location frame ([Start with your context](#start-with-your-context-when-what-and-where)) to see the situation. Then choose the route the question needs: Diagnose, Establish or Verify. [Three Investigation Routes](#three-investigation-routes-diagnose-establish-verify) explains each. The routes are not compulsory stages; change route as the evidence changes. The aim is a better-supported decision; the outcome depends on context.
+**Context shapes the route.** The Time, Object, and Location frame ([Start with your context](#start-with-your-context-when-what-and-where)) can help you see the situation. Then choose the route the question needs: Diagnose, Establish or Verify. [Three Investigation Routes](#three-investigation-routes-diagnose-establish-verify) explains each. The routes are not compulsory stages; change route as the evidence changes. The aim is a better-supported decision; the outcome depends on context.
 
 #### HEE’s central management question
 
@@ -227,7 +242,7 @@ Apply the Two Checks twice: before choosing an action (step 4; would the expendi
 
 ### 4. How should I use HEE?
 
-HEE is a practice-driven approach for asking better questions and reviewing decisions with your own evidence and judgment. It supports inquiry; it does not replace specialist judgment. Use proportionate evidence, record uncertainty, and keep illustrative examples and author-reported observations separate from independent findings. What is and is not established is set out in the [evidence note](#what-hee-is-and-is-not).
+HEE is a practice-driven approach for asking better questions and reviewing decisions with your own evidence and judgment. It supports inquiry; it does not replace specialist judgment. HEE is meant to be used with proportionate evidence, recorded uncertainty, and a clear separation of illustrative examples and author-reported observations from independent findings. What is and is not established is set out in the [evidence note](#what-hee-is-and-is-not).
 
 ## Key Terms and How HEE Fits with Other Methods
 
@@ -244,7 +259,7 @@ HEE is a practice-driven approach that works alongside existing management ideas
 | **Change management** | Will people adopt the change? | Can the organization sustain it after the launch effort? |
 | **Cost and performance measurement** | What does the output cost, and is it on target? | How much of the energy used served a justified purpose, and how much was drain? |
 
-**Choosing a method.** Use the method the question requires. Where OKRs, Lean, or another established approach already addresses the task, continue using it. Bring HEE’s questions alongside it when you need to examine capacity consumption, blocked application, or future coverage. HEE does not need to lead every investigation.
+**Choosing a method.** The method the question requires is the right one to use. Where OKRs, Lean, or another established approach already addresses the task, it can stay in place. HEE’s questions can sit alongside it when capacity consumption, blocked application, or future coverage needs examining. HEE does not need to lead every investigation.
 
 ### Three terms used in HEE
 
@@ -285,7 +300,7 @@ Spending capacity is not a failure in itself. HEE separates the Two Checks and t
 
 *These default moves are heuristics. Where evidence warrants a different action, record the rationale, authority, safeguards, and review date; keep the evidence state unchanged.*
 
-**A worked contrast [Illustrative].** The numbers are invented to show the logic, not evidence of a real case. A support team works heavy overtime for two weeks to resolve a product recall. The work was *justified*, but next month's normal demand will not be *covered* because no one has recovered: justified spending with a candidate future shortfall, so the owner names a renewal plan or reduces next-month commitments. Another team spends the same overtime re-keying data between two systems. That work is *not justified*, yet next month is *covered* because the team has slack: a drain candidate; coverage alone does not determine urgency. Check other risks and safeguards. The owner schedules the system fix. Same overtime, different decisions, and results alone would not have told them apart.
+**A worked contrast [Illustrative].** The numbers are invented to show the logic, not evidence of a real case. A support team works heavy overtime for two weeks to resolve a product recall. The work was *justified*, but next month's normal demand will not be *covered* because no one has recovered: justified spending with a candidate future shortfall, so the owner names a renewal plan or reduces next-month commitments. Another team spends the same overtime re-keying data between two systems. That work is *not justified*, yet next month is *covered* because the team has slack: a drain candidate; coverage alone does not determine urgency. Other risks and safeguards still need to be checked. The owner schedules the system fix. Same overtime, different decisions, and results alone would not have told them apart.
 
 **A cash-flavoured contrast [Illustrative].** The numbers are invented. A distribution team defers 40,000 (currency units) of vehicle maintenance for two quarters to meet a cost target. Next quarter the legitimate delivery demand is 100 vehicle-days, but credible usable capacity is 85 because breakdowns have risen. The immediate cash outflow was reduced, but net savings are not established. Was the deferral justified? Unknown without evidence about maintenance requirements, risks, alternatives, and expected costs. Is next quarter covered? Not covered under the stated forecast: 85 vehicle-days against demand of 100. The owner must secure feasible capacity or adjust commitments while preserving required safeguards, then reassess coverage. A target achieved, expenditure justified, and future demand covered are separate judgments.
 
@@ -303,7 +318,7 @@ The owner protects the justified response to demand and the correction of faulty
 
 **A learning example [Illustrative].** The numbers are invented. A student studies until midnight for a week to finish a project by its deadline. *Justified?* Partly: the deadline was real, but about a third of the late hours went on recopying notes that a simple outline would have avoided. *Covered?* Next week's exams need about 10 hours of study, and the student, tired from the week, can credibly give six usable hours after allowing for recovery and other commitments. That is Not covered. The student protects sleep, moves non-essential tasks, and asks the teacher whether any exam preparation can be spread out, then reviews at the end of next week whether the plan held. The same two questions work in other settings. Adapt the words to the learner's age and context; a younger student may answer the second question with a teacher or parent.
 
-**Read the Two Checks together.** Justified and Covered is justified expenditure. Justified and Not covered is justified spending with a candidate future shortfall. Not or partly justified and Covered is a drain candidate; coverage alone does not determine urgency. Check other risks and safeguards. Not or partly justified and Not covered is high priority.
+**Read the Two Checks together.** Justified and Covered is justified expenditure. Justified and Not covered is justified spending with a candidate future shortfall. Not or partly justified and Covered is a drain candidate; coverage alone does not determine urgency. Other risks and safeguards still need to be checked. Not or partly justified and Not covered is high priority.
 
 A recovery plan makes renewal credible only when it is feasible, timely, resourced, and owned; its existence alone is insufficient, and it does not by itself make coverage sufficient. The accountable owner makes the judgment, and for consequential decisions a second person who does not own the result checks it (they review the judgments of Justified? and Covered?; the Core’s [§6a](https://github.com/titumozammel/human-energy-economics#6a-justified-capacity-expenditure-versus-future-capacity-shortfall) gives the reasoning). Tier 1 decisions (low stakes, easily reversed) do not require a second-person check; evidence and proportionate safeguards still apply. A Tier 1 call is self-assessed by the accountable owner. These are decision questions and states, not scores.
 
@@ -321,11 +336,11 @@ HEE offers three investigation routes. Choose by the question: **Diagnose** inve
 
 **Start with a problem. Investigate what is causing it.**
 
-Use it when an execution gap, unwanted outcome, recurring rework, or failure to apply capability effectively needs explanation.
+It may help when an execution gap, unwanted outcome, recurring rework, or failure to apply capability effectively needs explanation.
 
-1. **Identify the problem:** Define the execution gap or unwanted outcome.
+1. **Identify the problem:** What is the execution gap or unwanted outcome?
 2. **Examine the symptoms:** Establish what is happening, where, and under what conditions.
-3. **Investigate possible causes:** Test whether the limiting condition is a Human Energy Gap, Drain Condition, Capability Gap, Capability Connection Gap, Enablement Gap, or Artificial Constraint Condition. With the Execution Deficit described below, these are the seven diagnostic conditions, a working vocabulary defined in the Core README. They are not seven equivalent causes: they include mechanisms, an execution-deficit trigger, and a legitimacy judgment.
+3. **Investigate possible causes:** Is the limiting condition a Human Energy Gap, Drain Condition, Capability Gap, Capability Connection Gap, Enablement Gap, or Artificial Constraint Condition? With the Execution Deficit described below, these are the seven diagnostic conditions, a working vocabulary defined in the Core README. They are not seven equivalent causes: they include mechanisms, an execution-deficit trigger, and a legitimacy judgment.
 4. **Identify what limits application:** Distinguish the observed problem from possible underlying causes.
 5. **Select a response:** If the evidence supports one, consider Protect, Recover, Develop, Connect, or Enable. If it does not, investigate further before selecting an intervention; Investigate is a diagnostic instruction, not a sixth intervention.
 
@@ -333,31 +348,31 @@ Use it when an execution gap, unwanted outcome, recurring rework, or failure to 
 
 *These five steps summarize the Core README’s [Field Triage](https://github.com/titumozammel/human-energy-economics#field-triage-one-page-h), [first pass](https://github.com/titumozammel/human-energy-economics#71-the-first-pass), and [six practitioner moves](https://github.com/titumozammel/human-energy-economics#the-six-practitioner-moves-h).*
 
-An **Execution Deficit** is a signal that execution is not producing the required result; it is not, by itself, an explanation of why. For a quick start, **Field Triage** needs only four words: missing, blocked, draining, mixed. If the answer is mixed, record each plausible or co-occurring condition and the evidence for it; they are not necessarily rivals. Choose the first test by weighing urgency, safety, likely impact, decision authority, reversibility, and cost.
+An **Execution Deficit** is a signal that execution is not producing the required result; it is not, by itself, an explanation of why. For a quick start, **Field Triage** needs only four words: missing, blocked, draining, mixed. If the answer is mixed, record each plausible or co-occurring condition and the evidence for it; they are not necessarily rivals. The first test can be chosen by weighing urgency, safety, likely impact, decision authority, reversibility, and cost.
 
 **A diagnostic example [Illustrative].** The details are invented. A team repeatedly misses delivery dates. The manager initially suspects a skill gap. Reviewing comparable tasks shows that staff complete the work correctly once approval arrives; most delay occurs while requests wait for authorization. This supports investigating blocked application before prescribing training. The manager tests delegated approval for a limited class of requests, with safeguards and a review date, then checks waiting time, errors, and downstream workload. If delays persist, the team revisits the explanation.
 
 ### 2. Establish — Resolving an Evidence Gap
 
-**Start with a decision that cannot yet be made. Gather what would let you make it.**
+**The starting point is a decision that cannot yet be made. The question is what evidence would let you make it.**
 
 Sometimes a decision cannot be made because the evidence is missing, whether or not a diagnosis or an audit is under way. **Establish** gathers the decision-relevant evidence: it moves a question from Unknown toward decidable without assuming a cause has been found, or records a documented Unknown if the evidence remains insufficient. *Decidable* means enough relevant evidence for a defensible decision, not that uncertainty has disappeared.
 
-**Establish in practice [Illustrative].** Take the vehicle-maintenance deferral above. Coverage is already judged Not covered: 85 vehicle-days against demand of 100. That finding stands on its own, and the owner acts on it now, by securing feasible capacity or adjusting commitments. What remains Unknown is whether the deferral was justified, and Establish addresses only that question. It names the decision (whether to extend the deferral next quarter) and the evidence that would decide it: the maintenance requirements, breakdown records since the deferral, repair-cost estimates, and the alternatives. It names who obtains each item and a decide-by date. If the evidence shows the deferral is raising cost or risk, the owner reassesses the justification. If the date passes without decisive evidence, justification stays on record as Unknown, with the extension decision escalated or made on a precautionary basis. The Not covered finding is unaffected either way. At no point does Establish claim to have found the cause. Full method: [Investigate: three branches](https://github.com/titumozammel/human-energy-economics#investigate-three-branches-h) and the Unknown stop rule in the Core README’s [coverage states](https://github.com/titumozammel/human-energy-economics#6a-justified-capacity-expenditure-versus-future-capacity-shortfall).
+**Establish in practice [Illustrative].** Consider the vehicle-maintenance deferral above. Coverage is already judged Not covered: 85 vehicle-days against demand of 100. That finding stands on its own, and the owner acts on it now, by securing feasible capacity or adjusting commitments. What remains Unknown is whether the deferral was justified, and Establish addresses only that question. It names the decision (whether to extend the deferral next quarter) and the evidence that would decide it: the maintenance requirements, breakdown records since the deferral, repair-cost estimates, and the alternatives. It names who obtains each item and a decide-by date. If the evidence shows the deferral is raising cost or risk, the owner reassesses the justification. If the date passes without decisive evidence, justification stays on record as Unknown, with the extension decision escalated or made on a precautionary basis. The Not covered finding is unaffected either way. At no point does Establish claim to have found the cause. Full method: [Investigate: three branches](https://github.com/titumozammel/human-energy-economics#investigate-three-branches-h) and the Unknown stop rule in the Core README’s [coverage states](https://github.com/titumozammel/human-energy-economics#6a-justified-capacity-expenditure-versus-future-capacity-shortfall).
 
 ### 3. The Audit Approach — Verification and Governance
 
-**Start with a defined standard. Check whether actual practice meets it.**
+**The starting point is a defined standard. The question is whether actual practice meets it.**
 
-Use it when a policy, procedure, control, requirement, or agreed standard must be verified.
+It may help when a policy, procedure, control, requirement, or agreed standard needs to be verified.
 
 1. **Define the standard:** Establish what should happen and what evidence would demonstrate it.
-2. **Examine actual practice:** Compare what happens in operation with the defined requirement.
-3. **Record the evidence:** Document conformity, deviations, exceptions, and unresolved questions.
+2. **Examine actual practice:** How does what happens in operation compare with the defined requirement?
+3. **Record the evidence:** Conformity, deviations, exceptions, and unresolved questions can be documented.
 4. **Assess the gap:** Determine what requires correction, escalation, or further investigation.
 5. **Support governance:** Provide an evidence-based basis for accountability, corrective action, and follow-up verification.
 
-Record each conclusion as **supported, partly supported, unsupported, or unknown**, and keep the evidence trail so that an independent reviewer can re-perform it. An audit finding may reveal a deviation, but verification alone does not necessarily explain its cause. An HEE review does not replace a formal compliance, financial, legal, or safety audit.
+Each conclusion can be recorded as **supported, partly supported, unsupported, or unknown**, with the evidence trail kept so that an independent reviewer can re-perform it. An audit finding may reveal a deviation, but verification alone does not necessarily explain its cause. An HEE review does not replace a formal compliance, financial, legal, or safety audit.
 
 **Audit logic:** Defined standard → Examination of practice → Evidence → Finding → Corrective action or governance decision.
 
@@ -378,7 +393,7 @@ HEE uses six execution factors to structure inquiry:
 - **Decision Process Quality** — whether decisions direct scarce capacity soundly in context: timely, evidence-informed, owned, and proportionate to the decision window and consequences.
 - **Enablement** — whether organizational conditions permit capability to be applied.
 
-In short: capability is what people can do, capacity is how much of it can be applied, and enablement is the work conditions that let it be applied.
+In short: capability is what people can do, capacity is the time, attention and energy available for the work, and enablement is the work conditions that let capability be applied.
 
 These factors help structure investigation; they do not, by themselves, establish a cause. The practical discipline is to identify the limiting condition before selecting a response. More training may not solve disconnection. More pressure may worsen depletion. More resources may not remove a decision or enablement constraint.
 
@@ -392,7 +407,7 @@ These factors help structure investigation; they do not, by themselves, establis
 
 Consequential decisions should be explicit and reviewable. In HEE, a decision is a choice about what to do, including waiting or taking no action. A reviewable decision records its reasons, evidence, and uncertainty in proportion to the stakes; a choice made without such a record is still a decision, but HEE cannot fully assess its basis. The Core README’s Decision Point makes four separate assessments: **Decision Enablement** (could we decide: decision rights, information, authority, access), **Decision Process Quality** (how we decided, and whether those who carry it out or bear its capacity cost were consulted or informed), **Decision Quality** (was the choice appropriate given what could reasonably be known) and **Decision Outcome Quality** (what happened). They are assessed separately because a favorable outcome does not prove a sound process, and an unfavorable outcome does not prove an unsound choice.
 
-**Where it connects.** Apply the Two Checks proportionately to decisions that affect capacity, and choose the investigation route (Diagnose, Establish, or Verify) that fits the question.
+**Where it connects.** The Two Checks can be applied proportionately to decisions that affect capacity, alongside the investigation route (Diagnose, Establish, or Verify) that fits the question.
 
 **Speed.** The Core README grades a decision by stakes and reversibility. Tier 1 (low stakes, easily reversed) is decided in the same sitting, with no full evidence log and no second-person check; a short record of the reasons and a review date still apply. Higher tiers add an independent check and a decide-by date. The Core README’s [decision-ready test](https://github.com/titumozammel/human-energy-economics#2-the-decision-ready-test-h), five items checked before committing (gap named; independent evidence; alternative explanation; safeguards and stop rule; review date and capacity destination), and its stop rule, written before the pilot, are the practical core of this section. In your own review, check whether the aids speed decisions without lowering their quality.
 
