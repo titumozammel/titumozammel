@@ -89,6 +89,14 @@ Each of the five companion repositories (HEEn, OSF, EES, 3C, and 5R) opens with 
 
 Also available as slides: [KPIs look fine. Do EX and CX agree? (3 pages, PDF)](https://ovinabo.com/HEE_Rethink_Execution.pdf) · [In the KPI review, what do we ask? What does HEE add? (4 pages, PDF)](https://ovinabo.com/HEE_KPI_Review.pdf) · [More pairs in the Core →](https://github.com/titumozammel/human-energy-economics#13-from-common-starting-questions-to-hee-questions)
 
+**Same work, different questions.** In one KPI review, three people may start with different questions:
+
+- Someone reviewing past effort may ask: Was the capacity spent justified?
+- Someone dealing with recurring problems may ask: What keeps creating the fix?
+- Someone planning the next cycle may ask: Is the next cycle covered?
+
+These perspectives may complement one another. Evidence can help to assess each question. You are welcome to start with the question closest to your work.
+
 This table is a summary of common questions; no table can list every question you may have. It is a public-facing subset. The Core README’s question map, with stable question IDs (A1, B1, and so on), is authoritative. It lists each question with its primary function, who asks it, where it is answered, and the decision it unlocks. It also routes job-role questions (finance, HR, operations, IT, risk, and others) to the right section.
 
 ---
